@@ -1,0 +1,12 @@
+Original string: Hello
+String length: 5
+Copied string: Hello
+Original string: Programming
+String length: 11
+Copied string: Programming
+Original string: C
+String length: 1
+Copied string: C
+Original string: 123456789
+String length: 9
+Copied string: 123456789

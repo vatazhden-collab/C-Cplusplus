@@ -1,0 +1,11 @@
+Max: 25
+Max index: 2
+Min: -18
+Min index: 4
+INT_MIN: -2147483648
+INT_MAX: 2147483647
+UINT_MAX: 4294967295
+Unsigned max: 30
+Unsigned max index: 2
+Unsigned min: 10
+Unsigned min index: 0

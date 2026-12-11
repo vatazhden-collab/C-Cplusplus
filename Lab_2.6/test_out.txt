@@ -1,0 +1,5 @@
+Enter first string:
+Enter second string:
+First string length: 5
+Second string length: 6
+Comparison result: -1

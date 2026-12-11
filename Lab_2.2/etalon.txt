@@ -1,0 +1,11 @@
+Original array:
+7 3 9 1 5 
+8 2 6 4 10 
+
+Maximum element: 10
+Index of maximum element: 9
+
+Sorted array:
+1 2 3 4 5 
+6 7 8 9 10 
+
